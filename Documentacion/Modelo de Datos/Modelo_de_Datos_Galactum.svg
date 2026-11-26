@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1250" viewBox="0 0 1720 1250" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<style>
+.t{font-size:15px;font-weight:700;fill:#fff;letter-spacing:.5px} .w{font-size:11px;fill:#a9c4ec;font-family:Consolas,Menlo,monospace}
+.f{font-size:12.5px;fill:#13233d} .ty{font-size:11px;fill:#6b7a90} .k{font-size:9.5px;font-weight:700;fill:#fff}
+.c{font-size:12px;font-weight:700;fill:#0b1f3a} .l{font-size:11px;fill:#2a4a7a;font-style:italic}
+.h1{font-size:24px;font-weight:700;fill:#0b1f3a} .h2{font-size:13px;fill:#4a5a72}
+</style>
+<rect width="1720" height="1250" fill="#f7f9fc"/>
+<text x="40" y="46" class="h1">Galactum · Modelo de datos del servidor autoritativo (MVP v0.12)</text>
+<text x="40" y="72" class="h2">Estado persistido en galactum_server_save.json (save_version 5). Cada caja es una colección del documento JSON; PK = clave del diccionario, FK = referencia por id a otra colección.</text>
+<text x="40" y="92" class="h2">Guardado atómico (archivo .tmp + rename) cada 60 s y al cerrar. Las cuentas se guardan al registrarse. Los catálogos de balance son de solo lectura.</text>
+<path d="M340,330 L430,330" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="346" y="324" class="c">1</text>
+<text x="419" y="324" class="c">1</text>
+<rect x="346.0" y="307" width="78.0" height="17" rx="4" fill="#e4ecf8"/><text x="385" y="320" class="l" text-anchor="middle">juega como</text><path d="M190.0,344 L190.0,430" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="196.0" y="360" class="c">1</text>
+<text x="196.0" y="424" class="c">0..5</text>
+<rect x="157.6" y="376.0" width="64.8" height="17" rx="4" fill="#e4ecf8"/><text x="190.0" y="389.0" class="l" text-anchor="middle">sesiones</text><path d="M340,700 L385,700 L385,440 L430,440" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="346" y="694" class="c">1</text>
+<text x="419" y="434" class="c">N</text>
+<rect x="359.2" y="549" width="51.599999999999994" height="17" rx="4" fill="#e4ecf8"/><text x="385" y="562" class="l" text-anchor="middle">agrupa</text><path d="M430,485 L405,485 L405,965.5 L430,965.5" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="419" y="479" class="c">1</text>
+<text x="419" y="959.5" class="c">N</text>
+<rect x="379.2" y="849" width="51.599999999999994" height="17" rx="4" fill="#e4ecf8"/><text x="405" y="862" class="l" text-anchor="middle">mejora</text><path d="M610.0,512 L610.0,640" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="616.0" y="528" class="c">1</text>
+<text x="616.0" y="634" class="c">N</text>
+<rect x="584.2" y="565.0" width="51.599999999999994" height="17" rx="4" fill="#e4ecf8"/><text x="610.0" y="578.0" class="l" text-anchor="middle">recibe</text><path d="M790,150 L1240,150" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="796" y="144" class="c">N</text>
+<text x="1229" y="144" class="c">1</text>
+<rect x="985.9" y="139" width="58.199999999999996" height="17" rx="4" fill="#e4ecf8"/><text x="1015.0" y="152" class="l" text-anchor="middle">está en</text><path d="M790,410 L1240,410" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="796" y="404" class="c">1</text>
+<text x="1229" y="404" class="c">1</text>
+<rect x="962.8" y="399" width="104.39999999999999" height="17" rx="4" fill="#e4ecf8"/><text x="1015.0" y="412" class="l" text-anchor="middle">nave (base_id)</text><path d="M790,445 L1200,445 L1200,680 L1240,680" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="796" y="439" class="c">1</text>
+<text x="1229" y="674" class="c">N</text>
+<rect x="1077.5" y="434" width="45.0" height="17" rx="4" fill="#e4ecf8"/><text x="1100" y="447" class="l" text-anchor="middle">envía</text><path d="M790,475 L1010.0,475 L1010.0,640" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="796" y="469" class="c">1</text>
+<text x="1016.0" y="634" class="c">N</text>
+<rect x="980.9" y="549" width="58.199999999999996" height="17" rx="4" fill="#e4ecf8"/><text x="1010.0" y="562" class="l" text-anchor="middle">recluta</text><path d="M790,500 L825,500 L825,965.5 L860,965.5" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="796" y="494" class="c">1</text>
+<text x="849" y="959.5" class="c">N</text>
+<rect x="753.0" y="835" width="144.0" height="17" rx="4" fill="#e4ecf8"/><text x="825" y="848" class="l" text-anchor="middle">registra (Eco.apply)</text><path d="M1450.0,323 L1450.0,345" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="1456.0" y="339" class="c">1</text>
+<text x="1456.0" y="339" class="c">N</text>
+<rect x="1417.6" y="323.0" width="64.8" height="17" rx="4" fill="#e4ecf8"/><text x="1450.0" y="336.0" class="l" text-anchor="middle">contiene</text><path d="M1450.0,600 L1450.0,640" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="1456.0" y="616" class="c">1</text>
+<text x="1456.0" y="634" class="c">0..N</text>
+<rect x="1327.6" y="609.0" width="64.8" height="17" rx="4" fill="#e4ecf8"/><text x="1360.0" y="622.0" class="l" text-anchor="middle">objetivo</text><path d="M1160,750 L1240,750" fill="none" stroke="#5a6b85" stroke-width="1.8"/>
+<text x="1166" y="744" class="c">N</text>
+<text x="1208" y="744" class="c">0..1</text>
+<g><rect x="40" y="110" width="300" height="234" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="40" y="110" width="300" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="40" y="146" width="300" height="8" fill="#0b1f3a"/>
+<text x="52" y="130" class="t">CUENTA</text>
+<text x="52" y="147" class="w">state.accounts[usuario]</text>
+<rect x="50" y="161" width="26" height="16" rx="3" fill="#d4a017"/><text x="63" y="173" class="k" text-anchor="middle">PK</text>
+<text x="84" y="174" class="f">username</text><text x="330" y="174" class="ty" text-anchor="end">texto</text>
+<text x="84" y="195" class="f">salt</text><text x="330" y="195" class="ty" text-anchor="end">texto (hex)</text>
+<text x="84" y="216" class="f">hash</text><text x="330" y="216" class="ty" text-anchor="end">PBKDF2-SHA256</text>
+<text x="84" y="237" class="f">iter</text><text x="330" y="237" class="ty" text-anchor="end">entero (4000)</text>
+<text x="84" y="258" class="f">failed</text><text x="330" y="258" class="ty" text-anchor="end">entero</text>
+<text x="84" y="279" class="f">locked_until</text><text x="330" y="279" class="ty" text-anchor="end">ms</text>
+<text x="84" y="300" class="f">created</text><text x="330" y="300" class="ty" text-anchor="end">ms</text>
+<rect x="50" y="308" width="26" height="16" rx="3" fill="#2f80ed"/><text x="63" y="320" class="k" text-anchor="middle">FK</text>
+<text x="84" y="321" class="f">player_id</text><text x="330" y="321" class="ty" text-anchor="end">→ JUGADOR</text>
+</g><g><rect x="40" y="430" width="300" height="129" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="40" y="430" width="300" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="40" y="466" width="300" height="8" fill="#0b1f3a"/>
+<text x="52" y="450" class="t">TOKEN_RENOVACION</text>
+<text x="52" y="467" class="w">accounts[u].refresh[sha256]</text>
+<rect x="50" y="481" width="26" height="16" rx="3" fill="#d4a017"/><text x="63" y="493" class="k" text-anchor="middle">PK</text>
+<text x="84" y="494" class="f">sha256(token)</text><text x="330" y="494" class="ty" text-anchor="end">texto</text>
+<text x="84" y="515" class="f">expira</text><text x="330" y="515" class="ty" text-anchor="end">ms (30 días)</text>
+<rect x="50" y="523" width="26" height="16" rx="3" fill="#2f80ed"/><text x="63" y="535" class="k" text-anchor="middle">FK</text>
+<text x="84" y="536" class="f">username</text><text x="330" y="536" class="ty" text-anchor="end">→ CUENTA</text>
+</g><g><rect x="40" y="650" width="300" height="234" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="40" y="650" width="300" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="40" y="686" width="300" height="8" fill="#0b1f3a"/>
+<text x="52" y="670" class="t">ALIANZA</text>
+<text x="52" y="687" class="w">state.alliances[tag]</text>
+<rect x="50" y="701" width="26" height="16" rx="3" fill="#d4a017"/><text x="63" y="713" class="k" text-anchor="middle">PK</text>
+<text x="84" y="714" class="f">tag</text><text x="330" y="714" class="ty" text-anchor="end">texto (3)</text>
+<text x="84" y="735" class="f">name / color / level</text><text x="330" y="735" class="ty" text-anchor="end"></text>
+<rect x="50" y="743" width="26" height="16" rx="3" fill="#2f80ed"/><text x="63" y="755" class="k" text-anchor="middle">FK</text>
+<text x="84" y="756" class="f">leader</text><text x="330" y="756" class="ty" text-anchor="end">→ JUGADOR</text>
+<text x="84" y="777" class="f">join_mode</text><text x="330" y="777" class="ty" text-anchor="end">abierta|solicitud</text>
+<text x="84" y="798" class="f">treasury</text><text x="330" y="798" class="ty" text-anchor="end">{recurso: n}</text>
+<text x="84" y="819" class="f">chat[]</text><text x="330" y="819" class="ty" text-anchor="end">mensajes</text>
+<text x="84" y="840" class="f">invites / requests</text><text x="330" y="840" class="ty" text-anchor="end">{pid: ms}</text>
+<text x="84" y="861" class="f">guild</text><text x="330" y="861" class="ty" text-anchor="end">ciclo, metas, puntos</text>
+</g><g><rect x="430" y="110" width="360" height="402" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="430" y="110" width="360" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="430" y="146" width="360" height="8" fill="#0b1f3a"/>
+<text x="442" y="130" class="t">JUGADOR</text>
+<text x="442" y="147" class="w">state.players[id]</text>
+<rect x="440" y="161" width="26" height="16" rx="3" fill="#d4a017"/><text x="453" y="173" class="k" text-anchor="middle">PK</text>
+<text x="474" y="174" class="f">id</text><text x="780" y="174" class="ty" text-anchor="end">plr_… | bot_…</text>
+<text x="474" y="195" class="f">name / avatar</text><text x="780" y="195" class="ty" text-anchor="end">texto</text>
+<rect x="440" y="203" width="26" height="16" rx="3" fill="#2f80ed"/><text x="453" y="215" class="k" text-anchor="middle">FK</text>
+<text x="474" y="216" class="f">tag</text><text x="780" y="216" class="ty" text-anchor="end">→ ALIANZA</text>
+<rect x="440" y="224" width="26" height="16" rx="3" fill="#2f80ed"/><text x="453" y="236" class="k" text-anchor="middle">FK</text>
+<text x="474" y="237" class="f">system</text><text x="780" y="237" class="ty" text-anchor="end">→ SISTEMA</text>
+<rect x="440" y="245" width="26" height="16" rx="3" fill="#2f80ed"/><text x="453" y="257" class="k" text-anchor="middle">FK</text>
+<text x="474" y="258" class="f">base_id</text><text x="780" y="258" class="ty" text-anchor="end">→ ENTIDAD</text>
+<text x="474" y="279" class="f">is_bot</text><text x="780" y="279" class="ty" text-anchor="end">bool</text>
+<text x="474" y="300" class="f">rank</text><text x="780" y="300" class="ty" text-anchor="end">R1–R5</text>
+<text x="474" y="321" class="f">resources</text><text x="780" y="321" class="ty" text-anchor="end">{recurso: n}</text>
+<text x="474" y="342" class="f">troops / wounded / cryo</text><text x="780" y="342" class="ty" text-anchor="end">{tropa: n}</text>
+<text x="474" y="363" class="f">items</text><text x="780" y="363" class="ty" text-anchor="end">{ítem: n}</text>
+<text x="474" y="384" class="f">tech</text><text x="780" y="384" class="ty" text-anchor="end">{investigación: nivel}</text>
+<text x="474" y="405" class="f">queues</text><text x="780" y="405" class="ty" text-anchor="end">build|research|train|heal|revive</text>
+<text x="474" y="426" class="f">shield_until / protected_until</text><text x="780" y="426" class="ty" text-anchor="end">ms</text>
+<text x="474" y="447" class="f">missions / daily</text><text x="780" y="447" class="ty" text-anchor="end">progreso</text>
+<text x="474" y="468" class="f">idem</text><text x="780" y="468" class="ty" text-anchor="end">{clave: ms}</text>
+<text x="474" y="489" class="f">created_ts / last_seen</text><text x="780" y="489" class="ty" text-anchor="end">ms</text>
+</g><g><rect x="430" y="640" width="360" height="171" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="430" y="640" width="360" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="430" y="676" width="360" height="8" fill="#0b1f3a"/>
+<text x="442" y="660" class="t">INFORME</text>
+<text x="442" y="677" class="w">state.reports[player_id][]</text>
+<rect x="440" y="691" width="26" height="16" rx="3" fill="#d4a017"/><text x="453" y="703" class="k" text-anchor="middle">PK</text>
+<text x="474" y="704" class="f">id</text><text x="780" y="704" class="ty" text-anchor="end">rep_…</text>
+<rect x="440" y="712" width="26" height="16" rx="3" fill="#2f80ed"/><text x="453" y="724" class="k" text-anchor="middle">FK</text>
+<text x="474" y="725" class="f">player_id</text><text x="780" y="725" class="ty" text-anchor="end">→ JUGADOR</text>
+<text x="474" y="746" class="f">kind</text><text x="780" y="746" class="ty" text-anchor="end">combate|espionaje|…</text>
+<text x="474" y="767" class="f">ts / read</text><text x="780" y="767" class="ty" text-anchor="end">ms / bool</text>
+<text x="474" y="788" class="f">detalle</text><text x="780" y="788" class="ty" text-anchor="end">resultado y registro</text>
+</g><g><rect x="430" y="880" width="360" height="171" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="430" y="880" width="360" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="430" y="916" width="360" height="8" fill="#0b1f3a"/>
+<text x="442" y="900" class="t">SALA_JUGADOR</text>
+<text x="442" y="917" class="w">players[id].rooms[room_id]</text>
+<rect x="440" y="931" width="26" height="16" rx="3" fill="#2f80ed"/><text x="453" y="943" class="k" text-anchor="middle">FK</text>
+<text x="474" y="944" class="f">room_id</text><text x="780" y="944" class="ty" text-anchor="end">→ catalog_rooms</text>
+<rect x="440" y="952" width="26" height="16" rx="3" fill="#2f80ed"/><text x="453" y="964" class="k" text-anchor="middle">FK</text>
+<text x="474" y="965" class="f">player_id</text><text x="780" y="965" class="ty" text-anchor="end">→ JUGADOR</text>
+<text x="474" y="986" class="f">level</text><text x="780" y="986" class="ty" text-anchor="end">entero</text>
+<text x="474" y="1007" class="f">pending</text><text x="780" y="1007" class="ty" text-anchor="end">producción</text>
+<text x="474" y="1028" class="f">last_ts</text><text x="780" y="1028" class="ty" text-anchor="end">ms</text>
+</g><g><rect x="860" y="880" width="300" height="171" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="860" y="880" width="300" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="860" y="916" width="300" height="8" fill="#0b1f3a"/>
+<text x="872" y="900" class="t">MOVIMIENTO_ECONOMICO</text>
+<text x="872" y="917" class="w">players[id].ledger[]</text>
+<rect x="870" y="931" width="26" height="16" rx="3" fill="#2f80ed"/><text x="883" y="943" class="k" text-anchor="middle">FK</text>
+<text x="904" y="944" class="f">player_id</text><text x="1150" y="944" class="ty" text-anchor="end">→ JUGADOR</text>
+<text x="904" y="965" class="f">ts</text><text x="1150" y="965" class="ty" text-anchor="end">ms</text>
+<text x="904" y="986" class="f">reason</text><text x="1150" y="986" class="ty" text-anchor="end">texto</text>
+<text x="904" y="1007" class="f">delta</text><text x="1150" y="1007" class="ty" text-anchor="end">{recurso: ±n}</text>
+<text x="904" y="1028" class="f">key</text><text x="1150" y="1028" class="ty" text-anchor="end">clave de idempotencia</text>
+</g><g><rect x="860" y="640" width="300" height="171" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="860" y="640" width="300" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="860" y="676" width="300" height="8" fill="#0b1f3a"/>
+<text x="872" y="660" class="t">TRIPULANTE</text>
+<text x="872" y="677" class="w">players[id].crew.owned[crew_id]</text>
+<rect x="870" y="691" width="26" height="16" rx="3" fill="#2f80ed"/><text x="883" y="703" class="k" text-anchor="middle">FK</text>
+<text x="904" y="704" class="f">crew_id</text><text x="1150" y="704" class="ty" text-anchor="end">→ catalog_crew</text>
+<rect x="870" y="712" width="26" height="16" rx="3" fill="#2f80ed"/><text x="883" y="724" class="k" text-anchor="middle">FK</text>
+<text x="904" y="725" class="f">player_id</text><text x="1150" y="725" class="ty" text-anchor="end">→ JUGADOR</text>
+<text x="904" y="746" class="f">stars</text><text x="1150" y="746" class="ty" text-anchor="end">1–5</text>
+<text x="904" y="767" class="f">ts</text><text x="1150" y="767" class="ty" text-anchor="end">ms</text>
+<text x="904" y="788" class="f">activo</text><text x="1150" y="788" class="ty" text-anchor="end">crew.active[]</text>
+</g><g><rect x="1240" y="110" width="420" height="213" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="1240" y="110" width="420" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="1240" y="146" width="420" height="8" fill="#0b1f3a"/>
+<text x="1252" y="130" class="t">SISTEMA</text>
+<text x="1252" y="147" class="w">state.galaxy.systems[id]</text>
+<rect x="1250" y="161" width="26" height="16" rx="3" fill="#d4a017"/><text x="1263" y="173" class="k" text-anchor="middle">PK</text>
+<text x="1284" y="174" class="f">id</text><text x="1650" y="174" class="ty" text-anchor="end">s01…s16</text>
+<text x="1284" y="195" class="f">name / index / hue</text><text x="1650" y="195" class="ty" text-anchor="end"></text>
+<text x="1284" y="216" class="f">seed</text><text x="1650" y="216" class="ty" text-anchor="end">entero</text>
+<text x="1284" y="237" class="f">opened_ts</text><text x="1650" y="237" class="ty" text-anchor="end">ms</text>
+<text x="1284" y="258" class="f">generated</text><text x="1650" y="258" class="ty" text-anchor="end">bool</text>
+<text x="1284" y="279" class="f">terrain[]</text><text x="1650" y="279" class="ty" text-anchor="end">portal, planetas</text>
+<text x="1284" y="300" class="f">respawns[]</text><text x="1650" y="300" class="ty" text-anchor="end">reapariciones</text>
+</g><g><rect x="1240" y="345" width="420" height="255" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="1240" y="345" width="420" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="1240" y="381" width="420" height="8" fill="#0b1f3a"/>
+<text x="1252" y="365" class="t">ENTIDAD</text>
+<text x="1252" y="382" class="w">systems[s].entities[id]</text>
+<rect x="1250" y="396" width="26" height="16" rx="3" fill="#d4a017"/><text x="1263" y="408" class="k" text-anchor="middle">PK</text>
+<text x="1284" y="409" class="f">id</text><text x="1650" y="409" class="ty" text-anchor="end">base_|ast_|xen_|plt_</text>
+<rect x="1250" y="417" width="26" height="16" rx="3" fill="#2f80ed"/><text x="1263" y="429" class="k" text-anchor="middle">FK</text>
+<text x="1284" y="430" class="f">system</text><text x="1650" y="430" class="ty" text-anchor="end">→ SISTEMA</text>
+<text x="1284" y="451" class="f">kind</text><text x="1650" y="451" class="ty" text-anchor="end">base|asteroid|xenoform|platform</text>
+<text x="1284" y="472" class="f">pos</text><text x="1650" y="472" class="ty" text-anchor="end">[x, y]</text>
+<text x="1284" y="493" class="f">rev</text><text x="1650" y="493" class="ty" text-anchor="end">versión (deltas)</text>
+<rect x="1250" y="501" width="26" height="16" rx="3" fill="#2f80ed"/><text x="1263" y="513" class="k" text-anchor="middle">FK</text>
+<text x="1284" y="514" class="f">owner</text><text x="1650" y="514" class="ty" text-anchor="end">→ JUGADOR (base)</text>
+<rect x="1250" y="522" width="26" height="16" rx="3" fill="#2f80ed"/><text x="1263" y="534" class="k" text-anchor="middle">FK</text>
+<text x="1284" y="535" class="f">occupant</text><text x="1650" y="535" class="ty" text-anchor="end">→ FLOTA (asteroide)</text>
+<text x="1284" y="556" class="f">element / remaining</text><text x="1650" y="556" class="ty" text-anchor="end">asteroide</text>
+<text x="1284" y="577" class="f">species / level / hp</text><text x="1650" y="577" class="ty" text-anchor="end">xenoforma</text>
+</g><g><rect x="1240" y="640" width="420" height="276" rx="8" fill="#ffffff" stroke="#0b1f3a" stroke-width="2"/>
+<rect x="1240" y="640" width="420" height="44" rx="8" fill="#0b1f3a"/>
+<rect x="1240" y="676" width="420" height="8" fill="#0b1f3a"/>
+<text x="1252" y="660" class="t">FLOTA</text>
+<text x="1252" y="677" class="w">systems[s].fleets[id]</text>
+<rect x="1250" y="691" width="26" height="16" rx="3" fill="#d4a017"/><text x="1263" y="703" class="k" text-anchor="middle">PK</text>
+<text x="1284" y="704" class="f">id</text><text x="1650" y="704" class="ty" text-anchor="end">flt_…</text>
+<rect x="1250" y="712" width="26" height="16" rx="3" fill="#2f80ed"/><text x="1263" y="724" class="k" text-anchor="middle">FK</text>
+<text x="1284" y="725" class="f">owner</text><text x="1650" y="725" class="ty" text-anchor="end">→ JUGADOR</text>
+<rect x="1250" y="733" width="26" height="16" rx="3" fill="#2f80ed"/><text x="1263" y="745" class="k" text-anchor="middle">FK</text>
+<text x="1284" y="746" class="f">target_id</text><text x="1650" y="746" class="ty" text-anchor="end">→ ENTIDAD</text>
+<text x="1284" y="767" class="f">mission</text><text x="1650" y="767" class="ty" text-anchor="end">gather|hunt|attack|scout|rally</text>
+<text x="1284" y="788" class="f">state</text><text x="1650" y="788" class="ty" text-anchor="end">outbound|working|returning</text>
+<text x="1284" y="809" class="f">origin / target</text><text x="1650" y="809" class="ty" text-anchor="end">[x, y]</text>
+<text x="1284" y="830" class="f">depart_ts / arrive_ts</text><text x="1650" y="830" class="ty" text-anchor="end">ms</text>
+<text x="1284" y="851" class="f">troops / wounded / cargo</text><text x="1650" y="851" class="ty" text-anchor="end">{…: n}</text>
+<rect x="1250" y="859" width="26" height="16" rx="3" fill="#2f80ed"/><text x="1263" y="871" class="k" text-anchor="middle">FK</text>
+<text x="1284" y="872" class="f">crew[]</text><text x="1650" y="872" class="ty" text-anchor="end">→ TRIPULANTE</text>
+<text x="1284" y="893" class="f">formation</text><text x="1650" y="893" class="ty" text-anchor="end">texto</text>
+</g><g><rect x="1240" y="960" width="420" height="150" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="2"/>
+<rect x="1240" y="960" width="420" height="44" rx="8" fill="#4a5568"/>
+<rect x="1240" y="996" width="420" height="8" fill="#4a5568"/>
+<text x="1252" y="980" class="t">CATÁLOGOS (solo lectura)</text>
+<text x="1252" y="997" class="w">data/*.json</text>
+<text x="1284" y="1024" class="f">catalog_troops / rooms / research</text><text x="1650" y="1024" class="ty" text-anchor="end"></text>
+<text x="1284" y="1045" class="f">catalog_items / crew / armory</text><text x="1650" y="1045" class="ty" text-anchor="end"></text>
+<text x="1284" y="1066" class="f">catalog_xenoforms / asteroids</text><text x="1650" y="1066" class="ty" text-anchor="end"></text>
+<text x="1284" y="1087" class="f">config_world.json</text><text x="1650" y="1087" class="ty" text-anchor="end">parámetros</text>
+</g>
+<g transform="translate(40,1180)"><rect x="0" y="-13" width="26" height="16" rx="3" fill="#d4a017"/><text x="13" y="-1" class="k" text-anchor="middle">PK</text>
+<text x="34" y="0" class="f">clave primaria</text><rect x="150" y="-13" width="26" height="16" rx="3" fill="#2f80ed"/><text x="163" y="-1" class="k" text-anchor="middle">FK</text>
+<text x="184" y="0" class="f">referencia a otra colección</text><text x="400" y="0" class="f">1 / N / 0..N = cardinalidad de la relación</text></g>
+<text x="40" y="1220" class="h2">Fuente: server/game_server.gd (new_player, save), server/net/auth.gd, server/sss/fleets.gd, server/sgm/economy.gd, server/reports.gd. Estructura extraída de un guardado real generado el 26/11/2026.</text>
+</svg>

@@ -1,0 +1,77 @@
+Godot Engine v4.6.2.stable.official.71f334935 - https://godotengine.org
+
+SYSTEM_GENERATED s15 (Aquila) entities=3372
+SSS_READY protocol=galactum-mvp-1 systems=16 entities=3372 players=72
+world gen ms=77 entities=3372 players=72
+  ok  player created
+  ok  welcome sent
+  ok  map delta sent
+base at (257.0, 87.0) power=950
+  ok  collect ok { "ore": 80, "aminoacids": 48, "co2": 48, "food": 68, "oxygen": 68, "plasma": 6, "credits": 60 }
+  ok  asteroid near spawn
+  ok  gather march { "type": "ack", "request_id": "t2059452605", "action": "march", "ok": true, "fleet_id": "flt_1342f04fefcf4482", "arrive_ts": 1795690319196 }
+  ok  gather fleet returned
+mined 420 of kliptium
+  ok  resources delivered
+  ok  xeno near spawn
+  ok  hunt march { "type": "ack", "request_id": "t3759288254", "action": "march", "ok": true, "fleet_id": "flt_cf6cfb04aa8d04b3", "arrive_ts": 1795690444765 }
+  ok  hunt report
+hunt: Caza exitosa: Esporo Errante N1 dmg=1500 wounded={  }
+  ok  enemy near
+enemy [XEN] Morix II troops={ "infantry_1": 9, "drones_1": 15, "pilots_1": 12, "gunners_1": 4, "shields_1": 6 } power=686
+  ok  scout march
+  ok  scout report
+scout precision=3 info keys=["precision", "power", "resources", "lootable", "troops_total"]
+  ok  attack march { "type": "ack", "request_id": "t3918706630", "action": "march", "ok": true, "fleet_id": "flt_994581f7cabd5c28", "arrive_ts": 1795690593540 }
+  ok  attack report
+attack: Victoria contra [XEN] Morix II rounds=3 loot={ "roderitium": 105, "kliptium": 105, "copper": 105, "water": 105, "aluminium": 105, "ore": 105, "food": 105, "aminoacids": 105, "oxygen": 105, "co2": 105 } att losses={ "drones_1": 2, "gunners_1": 2, "infantry_1": 5, "pilots_1": 2, "shields_1": 10 } def losses={ "drones_1": 13, "gunners_1": 4, "infantry_1": 8, "pilots_1": 10, "shields_1": 6 }
+wounded={ "drones_1": 1, "gunners_1": 1, "infantry_1": 3, "pilots_1": 1, "shields_1": 6 } cryo={ "infantry_1": 1, "shields_1": 3 }
+  ok  train { "type": "ack", "request_id": "t2912414684", "action": "train", "ok": true }
+  ok  upgrade factory { "type": "ack", "request_id": "t3908804601", "action": "upgrade_room", "ok": true }
+  ok  research { "type": "ack", "request_id": "t514844786", "action": "research", "ok": true }
+  ok  heal { "type": "ack", "request_id": "t2767478662", "action": "heal", "ok": true }
+  ok  help { "type": "ack", "request_id": "t1040824820", "action": "help", "ok": true }
+  ok  factory level 2
+  ok  tech done
+claim mission: ack { "credits": 200.0, "speedup_1m": 2.0 }
+relocate: ack 
+base now [269, 93] state ANCHORED
+raid: ack  incoming=1
+defense reports=1 -> Repeliste el ataque de [KRT] Vexor
+  ok  escape jump [107, 395]
+  ok  escape jump moved far
+  ok  galaxy view
+  ok  upcoming system locked
+SYSTEM_GENERATED s14 (Vela) entities=3372
+jump to s14 ms=140
+  ok  interstellar jump 
+  ok  player moved system
+  ok  base left old system
+  ok  base in new system
+  ok  veteran blocked from newest system
+  ok  guild view
+guild points=1225 level=3 ranking=5
+  ok  mark target 
+target hits=4 hitters=["Aruix-9", "Zeron_V", "Kelar", "DraexNova"] AP=2031 goals=["hunt:50", "deliver:146778", "war:3"]
+  ok  allies hit marked target
+  ok  events view
+tournament=Torneo de Cazadores participants=146 burned=640.875905000002 resource=Fiebre de Kliptium
+  ok  tournament finished with history
+history: Torneo de Cazadores pool=500.0 burned=640.88 ratio=1.28 advice=lower winners=[{ "rank": 1, "name": "[KRT] Rynia II", "points": 620 }, { "rank": 2, "name": "[VGA] LyruunRex", "points": 510 }, { "rank": 3, "name": "[ORI] Kelia_77", "points": 510 }]
+  ok  phase 2 room not built at start
+  ok  build cantina 
+  ok  cantina built
+  ok  free recruit [{ "id": "p40", "rarity": "rare", "new": true, "stars": 1 }]
+  ok  recruit x10
+recruit x10: ["p16:r*", "p02:r*", "p29:c*", "p41:c", "p21:r*", "p35:c*", "p06:r*", "p32:c*", "p20:c*", "p26:c*"]
+  ok  crew assign
+crew_mods={ "attack": 0.03, "hp": 0.048 }
+  ok  build workshop 
+  ok  workshop exchange rate=5
+player_view bytes=16278 msgs total=3
+save ms=106 size=2440841
+Estado restaurado desde user://smoke_save.json
+  ok  load ok
+load ms=143
+after load tick ok; fleets=143
+FAILURES=0
