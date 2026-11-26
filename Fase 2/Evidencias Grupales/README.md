@@ -1,6 +1,8 @@
 # Fase 2 — Evidencias Grupales
 
 ## Evidencias actuales
+- [Presentación Proyecto](./Presentacion%20Proyecto.pptx) de la Fase 2: plan vs. avance, arquitectura, modelo de datos, MVP, Docker, pruebas y organización (11 láminas con notas para el orador).
+- [Guía 2.4 — Desarrollo del proyecto](./2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_Galactum.docx) y [Guía 2.6 — Informe final](./2.6_GuiaEstudiante_Fase_2_Informe_Final_Proyecto_APT_Galactum.docx), con su versión en inglés.
 - Evolución de WorldState.
 - Sincronización snapshot + delta.
 - Manejo de secuencias.
