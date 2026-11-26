@@ -13,13 +13,16 @@ En `../Evidencias Grupales/` se encuentran:
 
 ## Evidencias técnicas de esta carpeta
 
-- [Documentación de Galactum](Evidencias_Documentacion_Galactum.docx).
-- [Sistema, aplicación y persistencia](Evidencias_Sistema_Aplicacion_y_BaseDeDatos_Galactum.docx).
-- [Evidencia de dockerización](Evidencia_Dockerizacion_Galactum.docx): ocho capturas reales y prueba de detención/inicio.
-- [Operación local con Docker](OPERACION_DOCKER.md).
-- [Registro de verificación](REGISTRO_VERIFICACION_DOCKER.md).
+Organizadas en dos subcarpetas: [Evidencias de Documentación](Evidencias%20de%20Documentacion/) y [Evidencias de Sistema (Aplicación / Base de Datos)](Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/).
 
-Las capturas están incorporadas en los Word. Esta entrega contiene documentación académica; el código del juego se mantiene en su repositorio técnico. La presentación permanece pendiente y no forma parte de esta publicación.
+
+- [Documentación de Galactum](Evidencias%20de%20Documentacion/Evidencias_Documentacion_Galactum.docx).
+- [Sistema, aplicación y persistencia](Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/Evidencias_Sistema_Aplicacion_y_BaseDeDatos_Galactum.docx).
+- [Evidencia de dockerización](Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/Evidencia_Dockerizacion_Galactum.docx): ocho capturas reales y prueba de detención/inicio.
+- [Operación local con Docker](Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/OPERACION_DOCKER.md).
+- [Registro de verificación](Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/REGISTRO_VERIFICACION_DOCKER.md).
+
+Las capturas están incorporadas en los Word. Esta entrega contiene documentación académica; el código del juego se mantiene en su repositorio técnico. La presentación de la Fase 2 está en [Evidencias Grupales](../Evidencias%20Grupales/Presentacion%20Proyecto.pptx) (agregada el 26/11/2026).
 
 ## Revisión antes de evaluación
 
@@ -40,3 +43,11 @@ El registro de revisión de arquitectura detalla sus comprobaciones; no extiende
 - [Documento 03 - Sprint Backlog](Documento%2003%20-%20Sprint%20Backlog.md), reconstruido desde el historial de commits del repositorio técnico.
 - La configuración Docker citada arriba quedó versionada en el repositorio técnico (commit `aa375ad`) y se verificó nuevamente: [registro del 10/11](../../Fase%203/Evidencias%20Proyecto/REGISTRO_VERIFICACION_DOCKER_2026-11-10.md).
 - Las evidencias posteriores a la Fase 2 (informes del feedback, video de demo y pruebas) están en [Fase 3](../../Fase%203/).
+
+## Actualización del 26 de noviembre
+
+Regularización según la revisión docente de evidencias:
+
+- Las evidencias técnicas se ordenaron en las subcarpetas [Evidencias de Documentación](Evidencias%20de%20Documentacion/) y [Evidencias de Sistema (Aplicación / Base de Datos)](Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/).
+- Se agregó la [Presentación Proyecto de la Fase 2](../Evidencias%20Grupales/Presentacion%20Proyecto.pptx).
+- La documentación técnica del proyecto quedó en la carpeta [Documentacion](../../Documentacion/README.md) de la raíz: retrospectivas, modelo de datos con diagrama, requisitos no funcionales, Docker (`Dockerfile`, `docker-compose.yml`, `.env.example`), pruebas e innovación.

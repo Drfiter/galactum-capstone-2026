@@ -1,6 +1,6 @@
 # Operación local de Galactum con Docker
 
-> **Actualización 10/11/2026.** La configuración Docker quedó versionada en el repositorio técnico y el servidor dedicado ahora exige cuenta. Pasos vigentes: en `mvp-v0.12/`, `copy .env.example .env` (completar `GALACTUM_JWT_SECRET`), `docker compose up -d --build`, abrir http://localhost:8080 → *Servidor dedicado* → *Crear cuenta* o *Entrar*. Verificación completa: [Registro Docker del 10/11](../../Fase%203/Evidencias%20Proyecto/REGISTRO_VERIFICACION_DOCKER_2026-11-10.md).
+> **Actualización 10/11/2026.** La configuración Docker quedó versionada en el repositorio técnico y el servidor dedicado ahora exige cuenta. Pasos vigentes: en `mvp-v0.12/`, `copy .env.example .env` (completar `GALACTUM_JWT_SECRET`), `docker compose up -d --build`, abrir http://localhost:8080 → *Servidor dedicado* → *Crear cuenta* o *Entrar*. Verificación completa: [Registro Docker del 10/11](../../../Fase%203/Evidencias%20Proyecto/REGISTRO_VERIFICACION_DOCKER_2026-11-10.md).
 
 ## Alcance
 

@@ -16,10 +16,10 @@ Las guías 2.4 y 2.6, en español e inglés, fueron leídas. En su contenido no 
 | S2 | [Definición Fase 1](../../../Fase%201/Evidencias%20Grupales/01_Definicion_Proyecto_APT_PUBLICA.md), [prototipo](../../../Fase%201/Evidencias%20Grupales/02_Prototipo_SSS_Arquitectura.md), [M0](../../../Fase%201/Evidencias%20Grupales/03_Avance_M0.md) | Alcance, planificación y base cliente–SSS |
 | S3 | [Documento 05](../Documento%2005%20-%20Documento%20de%20Diseño.md) | Decisiones válidas conservadas |
 | S4 | [Guía 2.4](../../Evidencias%20Grupales/2.4_GuiaEstudiante_Fase_2_DesarrolloProyecto_APT_Galactum.docx), [Guía 2.6](../../Evidencias%20Grupales/2.6_GuiaEstudiante_Fase_2_Informe_Final_Proyecto_APT_Galactum.docx), [2.4 inglés](../../Evidencias%20Grupales/2_4_Student_Guide_Phase_2_Project_Development_APT_Galactum.docx), [2.6 inglés](../../Evidencias%20Grupales/2_6_Student_Guide_Phase_2_Final_Report_APT_Galactum.docx) | Desarrollo, alcance y límites de Fase 2 |
-| S5 | [Evidencias de documentación](../Evidencias_Documentacion_Galactum.docx), Parte 2 §§4–9 | Módulos, protocolo, datos y despliegue |
-| S6 | [Sistema, aplicación y datos](../Evidencias_Sistema_Aplicacion_y_BaseDeDatos_Galactum.docx), partes A/B | Recorrido minero/PvE, catálogos y JSON |
-| S7 | [Dockerización](../Evidencia_Dockerizacion_Galactum.docx), §§2–6, figuras 1–8 | Servicios, imágenes, puertos, volumen y stop/start |
-| S8 | [Operación](../OPERACION_DOCKER.md) y [verificación Docker](../REGISTRO_VERIFICACION_DOCKER.md) | Restauración informada en logs y límites |
+| S5 | [Evidencias de documentación](../Evidencias%20de%20Documentacion/Evidencias_Documentacion_Galactum.docx), Parte 2 §§4–9 | Módulos, protocolo, datos y despliegue |
+| S6 | [Sistema, aplicación y datos](../Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/Evidencias_Sistema_Aplicacion_y_BaseDeDatos_Galactum.docx), partes A/B | Recorrido minero/PvE, catálogos y JSON |
+| S7 | [Dockerización](../Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/Evidencia_Dockerizacion_Galactum.docx), §§2–6, figuras 1–8 | Servicios, imágenes, puertos, volumen y stop/start |
+| S8 | [Operación](../Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/OPERACION_DOCKER.md) y [verificación Docker](../Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/REGISTRO_VERIFICACION_DOCKER.md) | Restauración informada en logs y límites |
 | S9 | Repositorio técnico autorizado, objeto `origin/main` = `735902689558c59f5ff05ce80e6e14d83909c0e6`, subárbol `mvp-v0.12` | Revisión directa en lectura de LEEME, arranque, cliente, enlace WebSocket, gateway, servidor, mundo, índice espacial, flotas, resolver y Catalog |
 
 El acceso a S9 se realizó mediante lectura de objetos Git, sin cambiar rama, archivos, configuración ni referencias del juego. Se publican responsabilidades y rutas ya descritas en S5; no código fuente ni partidas.

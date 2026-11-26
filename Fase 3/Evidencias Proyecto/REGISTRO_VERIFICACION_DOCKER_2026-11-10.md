@@ -4,7 +4,7 @@ Galactum MVP v0.12 · repositorio técnico Drfiter/galactum · carpeta `mvp-v0.1
 
 ## Qué cambió respecto del 3 de noviembre
 
-El registro del 3/11 ([Fase 2](../../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/REGISTRO_VERIFICACION_DOCKER.md)) documentó un ciclo stop/start, pero los archivos Docker no estaban en el repositorio técnico. El 10/11 se versionaron (commit `aa375ad`) y se verificó la configuración completa:
+El registro del 3/11 ([Fase 2](../../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/REGISTRO_VERIFICACION_DOCKER.md)) documentó un ciclo stop/start, pero los archivos Docker no estaban en el repositorio técnico. El 10/11 se versionaron (commit `aa375ad`) y se verificó la configuración completa:
 
 | Archivo | Función |
 |---|---|
