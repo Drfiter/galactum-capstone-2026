@@ -37,29 +37,15 @@ Copia descargable: [Galactum_demo_MVP_v0.12_2026-11-10.mp4](./Fase%203/Evidencia
 | Calidad | Pruebas automáticas headless y arnés de balance de 10.000 combates |
 | Gestión | Git/GitHub, Scrum con sprints de 2 semanas |
 
-## Integrantes y responsabilidades
+## Integrantes y roles
 
-### Lucas Orellana
-Responsabilidades consignadas en la planificación del proyecto:
-- Setup de entorno y WebSocket.
-- Sistema de viaje.
-- Sistema de minería.
-- Harness de balance.
-- Trabajo conjunto en resolver de combate y documentación.
+| Integrante | Rol en el equipo | Responsabilidades principales |
+|---|---|---|
+| Lucas Orellana | Desarrollador de red, viaje y balance | Entorno y WebSocket, sistema de viaje, minería, arnés de balance; resolver de combate y documentación en conjunto |
+| Mateo Orellana | Desarrollador de mundo y rendimiento | Spatial hash, snapshots, aparición de xenoformas, rallies, soak test y profiling; resolver de combate y documentación en conjunto |
+| Juan Castro | Desarrollador de minería y arquitectura (desde la Fase 2) | Asteroides y minería con cancelación por combate (M3); documentación de arquitectura de la Fase 2 (Vista Lógica, Diagrama de Componentes y Word consolidado) |
 
-### Mateo Orellana
-Responsabilidades consignadas en la planificación del proyecto:
-- Spatial hash.
-- Snapshots.
-- Spawning de xenoformas.
-- Sistema de rallies.
-- Soak test y profiling.
-- Trabajo conjunto en resolver de combate y documentación.
-
-### Juan Castro
-Se integró al equipo en la Fase 2. Aportes registrados en los repositorios:
-- Diseño e implementación de asteroides y minería con cancelación por combate (M3).
-- Documentación de arquitectura de la Fase 2: Vista Lógica, Diagrama de Componentes y Word consolidado.
+Los tres comparten el resolver de combate, las pruebas y la preparación de las evidencias.
 
 ## Metodología de trabajo
 El proyecto se planificó con Scrum:
@@ -108,7 +94,7 @@ El proyecto se planificó con Scrum:
 
 El código está en el repositorio técnico, carpeta `mvp-v0.12/`.
 
-**Opción A — Docker (recomendada para revisar):** solo requiere Docker Desktop.
+**Opción A — Docker (recomendada para revisar):** solo requiere Docker Desktop. También se puede levantar desde este repositorio, sin clonar el juego: ver [Documentacion/Docker](./Documentacion/Docker/README.md).
 
 ```powershell
 cd mvp-v0.12
@@ -124,16 +110,27 @@ Abrir http://localhost:8080 → *Servidor dedicado* → usuario y contraseña �
 
 ## Pruebas
 
-| Suite | Resultado (10/11/2026) |
+| Suite | Resultado (26/11/2026) |
 |---|---|
 | Pruebas canónicas (`run_tests`) | 24 OK, 0 fallidas |
 | Bucle completo del servidor (`server_smoke`) | 0 fallas |
 | Errores del feedback (`feedback_checks`) | 24 OK, 0 fallidas |
-| Funcionalidades nuevas (`features_checks`) | 206 OK, 0 fallidas |
+| Funcionalidades nuevas (`features_checks`) | 207 OK, 0 fallidas |
 | Arnés de balance, 10.000 combates por enfrentamiento | 15/15 enfrentamientos entre 60 % y 75 % |
 | Docker: build, salud, cuentas por nginx, persistencia y navegador | Verificado |
 
-Comandos y salidas completas: [docs/TESTING.md](./docs/TESTING.md).
+Plan, criterios y salidas completas: [Documentacion/Pruebas](./Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) · historial en [docs/TESTING.md](./docs/TESTING.md).
+
+## Documentación del proyecto
+
+| Documento | Enlace |
+|---|---|
+| Retrospectivas (metodología ágil) | [Documentacion/Metodologia Agil](./Documentacion/Metodologia%20Agil/Retrospectivas_Galactum.md) |
+| Modelo de datos con diagrama | [Documentacion/Modelo de Datos](./Documentacion/Modelo%20de%20Datos/README.md) |
+| Requisitos no funcionales | [Documentacion/Requisitos No Funcionales](./Documentacion/Requisitos%20No%20Funcionales/Requisitos_No_Funcionales_Galactum.md) |
+| Docker: `Dockerfile`, `docker-compose.yml`, `.env.example` | [Documentacion/Docker](./Documentacion/Docker/README.md) |
+| Plan y resultados de pruebas | [Documentacion/Pruebas](./Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) |
+| Innovación | [Documentacion/Innovacion](./Documentacion/Innovacion/Innovacion_Galactum.md) |
 
 ## Evidencias CAPSTONE
 - [Fase 1](./Fase%201/)

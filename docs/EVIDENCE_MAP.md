@@ -1,5 +1,28 @@
 # Mapa de evidencias
 
+## Regularización del 26 de noviembre de 2026
+
+Respuesta a la revisión docente de evidencias.
+
+| Pendiente señalado | Dónde está ahora |
+|---|---|
+| Fase 1 · Presentación Proyecto.pptx | [Fase 1/Evidencias Grupales/Presentacion Proyecto.pptx](../Fase%201/Evidencias%20Grupales/Presentacion%20Proyecto.pptx) |
+| Fase 1 · Diario 1.2 de Lucas Orellana en Word | [Fase 1/Evidencias Individuales/Orellana_Lucas_1.2_APT122_DiarioReflexionFase1.docx](../Fase%201/Evidencias%20Individuales/Orellana_Lucas_1.2_APT122_DiarioReflexionFase1.docx) |
+| Fase 2 · Evidencias de documentación | [Fase 2/Evidencias Proyecto (version Agil)/Evidencias de Documentacion](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Evidencias%20de%20Documentacion/) |
+| Fase 2 · Evidencias de sistema (Aplicación / Base de datos) | [Fase 2/Evidencias Proyecto (version Agil)/Evidencias de Sistema (Aplicacion y Base de Datos)](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/) |
+| Fase 2 · Presentación Proyecto.pptx | [Fase 2/Evidencias Grupales/Presentacion Proyecto.pptx](../Fase%202/Evidencias%20Grupales/Presentacion%20Proyecto.pptx) |
+| Fase 3 · Diario 3.1 de Lucas Orellana | [Fase 3/Evidencias Individuales/Orellana_Lucas_3.1_APT122_DiarioReflexionFase3.docx](../Fase%203/Evidencias%20Individuales/Orellana_Lucas_3.1_APT122_DiarioReflexionFase3.docx) |
+| Fase 3 · Diario 3.1 de Mateo Orellana | [Fase 3/Evidencias Individuales/Orellana_Mateo_3.1_APT122_DiarioReflexionFase3.docx](../Fase%203/Evidencias%20Individuales/Orellana_Mateo_3.1_APT122_DiarioReflexionFase3.docx) |
+| Retrospectivas | [Documentacion/Metodologia Agil/Retrospectivas_Galactum.md](../Documentacion/Metodologia%20Agil/Retrospectivas_Galactum.md) (+ .docx) |
+| Modelo de datos con diagrama | [Documentacion/Modelo de Datos](../Documentacion/Modelo%20de%20Datos/README.md) (PNG, SVG y .docx) |
+| Requisitos no funcionales | [Documentacion/Requisitos No Funcionales](../Documentacion/Requisitos%20No%20Funcionales/Requisitos_No_Funcionales_Galactum.md) (+ .docx) |
+| Docker: Dockerfile, docker-compose, .env.example | [Documentacion/Docker](../Documentacion/Docker/README.md) |
+| Pruebas | [Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md](../Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) (+ .docx y salidas del 26/11) |
+| Innovación | [Documentacion/Innovacion/Innovacion_Galactum.md](../Documentacion/Innovacion/Innovacion_Galactum.md) (+ .docx) |
+| README: integrantes y roles | [README › Integrantes y roles](../README.md#integrantes-y-roles) |
+
+Pendientes de Juan Castro (los regulariza él): diarios y autoevaluaciones 1.1, 1.2 y 1.3 de la Fase 1 y diario 3.1 de la Fase 3.
+
 ## Evidencias vigentes — 10 de noviembre de 2026
 
 | Fase | Tipo | Evidencia |

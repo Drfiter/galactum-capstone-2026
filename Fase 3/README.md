@@ -19,6 +19,19 @@ En [Evidencias Proyecto](./Evidencias%20Proyecto/):
 
 Las salidas completas de las pruebas automáticas están en [docs/pruebas](../docs/pruebas/) y su resumen en [docs/TESTING.md](../docs/TESTING.md).
 
+## Evidencias individuales
+
+En [Evidencias Individuales](./Evidencias%20Individuales/):
+
+| Integrante | Evidencia |
+|---|---|
+| Lucas Orellana | [Orellana_Lucas_3.1_APT122_DiarioReflexionFase3.docx](./Evidencias%20Individuales/Orellana_Lucas_3.1_APT122_DiarioReflexionFase3.docx) |
+| Mateo Orellana | [Orellana_Mateo_3.1_APT122_DiarioReflexionFase3.docx](./Evidencias%20Individuales/Orellana_Mateo_3.1_APT122_DiarioReflexionFase3.docx) |
+
+## Documentación técnica
+
+Retrospectivas, modelo de datos, requisitos no funcionales, Docker, pruebas e innovación: [Documentacion](../Documentacion/README.md).
+
 ## Borradores para el equipo
 
 | Archivo | Uso |
