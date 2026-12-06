@@ -11,6 +11,7 @@ Galactum · Equipo 3 · MVP v0.12.
 | [Documento 03 - Sprint Backlog](../Documento%2003%20-%20Sprint%20Backlog.md) | Lo entregado en cada sprint. |
 | [Documento 04 - Definition of Done](../Documento%2004%20-%20Definition%20of%20Done.md) | Criterios de terminado. |
 | [Documento 05 - Documento de Diseño](../Documento%2005%20-%20Documento%20de%20Dise%C3%B1o.md) | Diseño del juego. |
+| [Documento 06 - Plan de Pruebas](../Documento%2006%20-%20Plan%20de%20Pruebas.docx) | Plan, casos, criterios y resultados de las pruebas ([Markdown](../Documento%2006%20-%20Plan%20de%20Pruebas.md)). |
 
 ## Documentación técnica del proyecto
 

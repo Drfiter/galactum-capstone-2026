@@ -1,0 +1,51 @@
+Godot Engine v4.6.2.stable.official.71f334935 - https://godotengine.org
+
+== Galactum: pruebas del feedback ==
+SYSTEM_GENERATED s15 (Aquila) entities=3372
+SSS_READY protocol=galactum-mvp-1 systems=16 entities=3372 players=72
+  [OK]   la tarjeta de la xenoforma muestra el botón Cazar
+  [OK]   el botón sigue vivo tras la actualización
+  [OK]   soltar sobre Cazar abre el envío de flota
+  [OK]   la barra inferior sigue oculta justo después de cerrar la tarjeta
+  [OK]   la barra inferior vuelve a aparecer después
+  [OK]   la Astronave inicia el viaje
+  [OK]   la Astronave llegó a otra posición ((523.0, 235.0) -> (537.0, 241.0))
+  [OK]   el indicador muestra la nueva posición (X:537  Y:241, nave en (537.0, 241.0))
+  [OK]   sin nombres internos de estado en textos visibles []
+  cubierta: etiquetas=[P: (508.3237, 564.5803), S: (611.4919, 212.768)]  zona libre: y 180..1212, x desde 310
+  [OK]   ninguna etiqueta queda bajo la barra de colas
+  [OK]   ninguna etiqueta queda bajo la barra inferior
+  [OK]   ninguna etiqueta queda bajo la tarjeta de misiones
+  [OK]   la nave se muestra en vista lateral por defecto
+  [OK]   la vista lateral tiene todas las salas del catálogo (24)
+  [OK]   cada sala aparece abierta si está construida y con persiana si no
+  [OK]   camina el Comandante y cada tripulante activo (3)
+  [OK]   la cubierta del Puente es transitable
+  [OK]   el botón cambia a la cubierta 3D
+  [OK]   y vuelve a la vista lateral
+  [OK]   la tienda ofrece la Astronave y las 5 naves nuevas
+  [OK]   cada nave tiene su modelo 3D y su imagen de tienda []
+  [OK]   un comandante nuevo luce la Astronave Pionera
+  [OK]   sin Materia Oscura no se puede comprar una nave
+  [OK]   comprar el Corsario Aurora cobra su precio en MO
+  [OK]   la nave comprada queda equipada
+  [OK]   el mapa muestra a todos el casco equipado
+  [OK]   no se puede comprar dos veces la misma nave
+  [OK]   no se puede equipar una nave que no se tiene
+  [OK]   la vista lateral muestra el casco equipado
+  [OK]   se puede volver a la Astronave Pionera
+  [OK]   los bots lucen naves distintas en el mapa (6 cascos)
+  chat: 29 mensajes de sistema con comandantes, 0 sin la etiqueta [VGA]
+  [OK]   hubo combates de la alianza durante la simulación
+  [OK]   todos los combates del chat muestran la etiqueta de tu alianza
+  [OK]   ningún comandante se llama como un tripulante []
+  [OK]   9 efectos de sonido cargados
+  [OK]   música de 32 s cargada
+  [OK]   la música suena durante la partida
+  [OK]   el Menú tiene el interruptor de Efectos
+  [OK]   los botones hacen clic
+  [OK]   el interruptor de Música la apaga
+  [OK]   la preferencia de Música se guarda
+  [OK]   el interruptor de Música la vuelve a encender
+  [OK]   con Efectos apagados no suena nada
+== 43 OK, 0 FALLIDAS ==

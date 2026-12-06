@@ -51,7 +51,7 @@ Estados: **Cumple** (verificado con prueba o ejecución), **Parcial** (implement
 |---|---|---|---|---|
 | RNF-20 | El balance se ajusta sin tocar código. | Tropas, salas, investigación, ítems, xenoformas y eventos en `data/*.json`. | 18 catálogos JSON + `config_world.json`. | Cumple |
 | RNF-21 | El código está organizado por responsabilidades. | Módulos `server/sss` (mundo, flotas, rallies), `server/sgm` (economía, progresión), `server/net` (red, cuentas), `client/` y `ui/`; GDScript tipado. | Estructura del repositorio y [arquitectura](../../docs/ARCHITECTURE.md). | Cumple |
-| RNF-22 | Todo cambio se puede verificar automáticamente. | Suites sin interfaz gráfica; cada error corregido agrega una prueba de regresión. | 255 comprobaciones + prueba de humo, 0 fallas (26/11). | Cumple |
+| RNF-22 | Todo cambio se puede verificar automáticamente. | Suites sin interfaz gráfica; cada error corregido agrega una prueba de regresión. | 281 comprobaciones + prueba de humo, 0 fallas (06/12). | Cumple |
 | RNF-23 | El balance del combate se mantiene dentro de rango. | Triángulo Infantería > Drones > Pilotos > Infantería con 60–75 % de victorias en N1–N5. | Arnés de 10.000 combates por enfrentamiento: 15/15 en rango (61,9–70,2 %). | Cumple |
 
 ## Usabilidad

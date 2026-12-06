@@ -51,3 +51,7 @@ Regularización según la revisión docente de evidencias:
 - Las evidencias técnicas se ordenaron en las subcarpetas [Evidencias de Documentación](Evidencias%20de%20Documentacion/) y [Evidencias de Sistema (Aplicación / Base de Datos)](Evidencias%20de%20Sistema%20%28Aplicacion%20y%20Base%20de%20Datos%29/).
 - Se agregó la [Presentación Proyecto de la Fase 2](../Evidencias%20Grupales/Presentacion%20Proyecto.pptx).
 - La documentación técnica del proyecto quedó en la carpeta [Documentacion](../../Documentacion/README.md) de la raíz: retrospectivas, modelo de datos con diagrama, requisitos no funcionales, Docker (`Dockerfile`, `docker-compose.yml`, `.env.example`), pruebas e innovación.
+
+## Actualización del 6 de diciembre
+
+- [Documento 06 - Plan de Pruebas](Documento%2006%20-%20Plan%20de%20Pruebas.docx) ([Markdown](Documento%2006%20-%20Plan%20de%20Pruebas.md)): plan, estrategia, criterios de aceptación, casos de prueba, trazabilidad con los requisitos no funcionales y resultados ejecutados el 06/12/2026 sobre la versión 0.12.8 (281 comprobaciones + prueba de humo, 0 fallas).

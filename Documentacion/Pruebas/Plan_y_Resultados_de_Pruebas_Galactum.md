@@ -1,8 +1,8 @@
-# Plan y resultados de pruebas — Galactum MVP v0.12
+# Plan y resultados de pruebas — Galactum
 
 Galactum · Equipo 3 (Mundo y Combate) · Proyecto APT, Duoc UC 2026 · Lucas Orellana, Mateo Orellana y Juan Castro.
 
-Última ejecución: **26/11/2026**, Godot 4.6.2, repositorio técnico Drfiter/galactum, carpeta `mvp-v0.12/`, commit `14cc268` (versión 0.12.4). Salidas completas en [resultados_2026-11-26](./resultados_2026-11-26/).
+**Última ejecución: 06/12/2026.** Godot 4.6.2, repositorio técnico Drfiter/galactum, carpeta `mvp-v0.12/`, commit `d20e297` (versión 0.12.8). Salidas completas en [resultados_2026-12-06](./resultados_2026-12-06/). Ejecución anterior (26/11/2026, v0.12.4) en [resultados_2026-11-26](./resultados_2026-11-26/).
 
 ## 1. Objetivo
 
@@ -12,8 +12,8 @@ Comprobar que el servidor autoritativo y el cliente de Galactum cumplen las func
 
 | Incluido | Fuera de alcance (MVP) |
 |---|---|
-| Resolver de combate, economía, colas, minería, caza, PvP, galaxia, alianzas, Asedio, progresión, LiveOps, Expediciones, endgame y cuentas JWT | Pruebas de carga con cientos de clientes concurrentes |
-| Regresión de los 7 errores del feedback del 26/10/2026 | Medición de FPS y batería en teléfonos reales |
+| Resolver de combate, economía, colas, minería, caza, PvP, galaxia, alianzas, Asedio, progresión, LiveOps, Expediciones, endgame, naves y cuentas JWT | Pruebas de carga con cientos de clientes concurrentes |
+| Regresión de los errores del feedback del 26/10/2026 y de los corregidos después | Medición de FPS y batería en teléfonos reales |
 | Balance del triángulo de tropas (N1–N5) | Pagos reales |
 | Despliegue con Docker (build, salud, persistencia) | HTTPS/WSS fuera del PC |
 
@@ -22,8 +22,8 @@ Comprobar que el servidor autoritativo y el cliente de Galactum cumplen las func
 - **Pruebas unitarias del núcleo puro.** El resolver de combate y la economía no dependen de la red ni de la interfaz, así que se prueban directamente. El resolver se desarrolló con TDD.
 - **Pruebas basadas en propiedades.** Se ejecutan cientos de combates aleatorios y se exige que se cumpla una regla. Por ejemplo, el total de tropas nunca crece después de un combate.
 - **Prueba de humo del servidor completo.** Recorre el bucle del juego avanzando el reloj: recolectar, minar, cazar, espiar, atacar, entrenar, mejorar, investigar, guardar y restaurar.
-- **Pruebas de regresión.** Cada error corregido agrega una prueba que falla sin el arreglo y pasa con él. Por ejemplo, el título borraba el idioma elegido al guardar el volumen; la prueba "preferencias del título" lo cubre desde el 12/11.
-- **Pruebas de funcionalidades.** Hay comprobaciones para cada una de las 9 fases agregadas tras el feedback.
+- **Pruebas de regresión.** Cada error corregido agrega una prueba que falla sin el arreglo y pasa con él.
+- **Pruebas de funcionalidades.** Hay comprobaciones para cada una de las 9 fases agregadas tras el feedback y para las mejoras posteriores.
 - **Arnés de balance.** Simula 10.000 combates por enfrentamiento y exige entre 60 % y 75 % de victorias para la tropa favorecida.
 - **Verificación de despliegue.** Docker Compose: construcción, chequeo de salud, acceso web, cuentas a través de nginx y persistencia.
 - **Pruebas manuales de interfaz.** Recorrido guiado en PC (1280×720) y en relación de aspecto de teléfono (1560×720), con capturas.
@@ -37,18 +37,18 @@ Todas las suites automáticas corren **sin interfaz gráfica** (`--headless`), e
 - El servidor en Docker queda `healthy` y conserva cuentas y partidas tras `docker compose down` / `up`.
 - Una funcionalidad solo se considera terminada si tiene sus pruebas y pasan (Definition of Done).
 
-## 5. Suites y resultados (26/11/2026)
+## 5. Suites y resultados (06/12/2026)
 
 | Suite | Comando (desde `mvp-v0.12/`) | Qué cubre | Resultado | Salida |
 |---|---|---|---|---|
-| Canónicas | `godot --headless --path . res://tests/run_tests.tscn` | Resolver de combate, economía (saldos, rollback, idempotencia), heridos, producción y formato de números | **24 OK, 0 fallidas** | [run_tests.txt](./resultados_2026-11-26/run_tests.txt) |
-| Bucle completo | `godot --headless --path . res://tests/server_smoke.tscn` | Servidor completo de punta a punta, guardar y restaurar | **FAILURES=0** | [server_smoke.txt](./resultados_2026-11-26/server_smoke.txt) |
-| Errores del feedback | `godot --headless --path . res://tests/feedback_checks.tscn` | Los 7 errores del 26/10 | **24 OK, 0 fallidas** | [feedback_checks.txt](./resultados_2026-11-26/feedback_checks.txt) |
-| Funcionalidades | `godot --headless --path . res://tests/features_checks.tscn` | Las 9 fases y regresiones | **207 OK, 0 fallidas** | [features_checks.txt](./resultados_2026-11-26/features_checks.txt) |
-| Balance | `godot --headless --path . res://tools/balance_harness.tscn -- --n=10000` | Triángulo de tropas N1–N5 | **15/15 en rango (61,9–70,2 %)**, ejecutado el 10/11 sin cambios de balance posteriores | [balance_harness_10000_2026-11-10.txt](./resultados_2026-11-26/balance_harness_10000_2026-11-10.txt) |
+| Canónicas | `godot --headless --path . res://tests/run_tests.tscn` | Resolver de combate, economía (saldos, rollback, idempotencia), heridos, producción y formato de números | **24 OK, 0 fallidas** | [run_tests.txt](./resultados_2026-12-06/run_tests.txt) |
+| Bucle completo | `godot --headless --path . res://tests/server_smoke.tscn` | Servidor completo de punta a punta, guardar y restaurar | **FAILURES=0** | [server_smoke.txt](./resultados_2026-12-06/server_smoke.txt) |
+| Regresión | `godot --headless --path . res://tests/feedback_checks.tscn` | Los 7 errores del feedback del 26/10, audio y música, naves de la flota y chat de alianza | **43 OK, 0 fallidas** | [feedback_checks.txt](./resultados_2026-12-06/feedback_checks.txt) |
+| Funcionalidades | `godot --headless --path . res://tests/features_checks.tscn` | Las 9 fases, regresiones y mejora general | **214 OK, 0 fallidas** | [features_checks.txt](./resultados_2026-12-06/features_checks.txt) |
+| Balance | `godot --headless --path . res://tools/balance_harness.tscn -- --n=10000` | Triángulo de tropas N1–N5 | **15/15 en rango (61,9–70,2 %)**. Ejecutado el 10/11; los catálogos de tropas y el resolver no cambiaron desde entonces | [balance_harness_10000_2026-11-10.txt](./resultados_2026-12-06/balance_harness_10000_2026-11-10.txt) |
 | Docker | `docker compose up -d --build` + cliente WebSocket de prueba | Build, salud, web, cuentas por `/ws`, rechazo sin cuenta, persistencia | **Verificado el 10/11**; configuración validada el 26/11 | [Docker](../Docker/VERIFICACION_2026-11-26.md) |
 
-**Total automático: 255 comprobaciones + prueba de humo, 0 fallas.**
+**Total automático: 281 comprobaciones + prueba de humo, 0 fallas.**
 
 Comprobaciones de la suite de funcionalidades por fase:
 
@@ -58,14 +58,15 @@ Comprobaciones de la suite de funcionalidades por fase:
 | 2 · Comandante | 21 |
 | 3 · Armería y equipamiento | 16 |
 | 4 · Alianzas | 19 |
-| 4 · Asedio y refuerzos | 15 |
-| 5 · Progresión | 24 |
-| 6 · LiveOps | 21 |
+| 4 · Asedio y refuerzos | 16 |
+| 5 · Progresión | 25 |
+| 6 · LiveOps | 22 |
 | 7 · Expediciones | 27 |
 | 8 · Endgame | 26 |
 | 9 · Cuentas (registro, login, JWT) | 21 |
 | Regresión: preferencias del título | 1 |
-| **Total** | **207** |
+| Mejora general | 4 |
+| **Total** | **214** |
 
 ## 6. Casos de prueba destacados
 
@@ -82,15 +83,18 @@ Comprobaciones de la suite de funcionalidades por fase:
 | CP-09 | Token alterado | JWT con la firma modificada | La firma no valida; el servidor responde `AUTH_INVALID_TOKEN` | features_checks | OK |
 | CP-10 | Fuerza bruta | 5 contraseñas incorrectas seguidas | Cuenta bloqueada 5 minutos | features_checks | OK |
 | CP-11 | Renovación de sesión | Usar un token de renovación | Se emite uno nuevo y el anterior deja de servir | features_checks | OK |
-| CP-12 | Persistencia en Docker | `docker compose down` y `up` | La cuenta sigue existiendo | Docker (10/11) | OK |
+| CP-12 | Refuerzos en camino | Enviar un segundo refuerzo a una nave aliada casi llena | No se supera la capacidad | features_checks | OK |
+| CP-13 | Acciones de depuración | Enviar una intención `debug_` al servidor dedicado | Rechazada | features_checks | OK |
+| CP-14 | Compra de nave sin recursos | Comprar una nave sin Materia Oscura | Rechazada, sin cambios | feedback_checks | OK |
+| CP-15 | Persistencia en Docker | `docker compose down` y `up` | La cuenta sigue existiendo | Docker (10/11) | OK |
 
 ## 7. Trazabilidad con los requisitos no funcionales
 
 | RNF | Casos o suites |
 |---|---|
-| RNF-02, RNF-03 (desempeño) | server_smoke: `world gen ms=77`, `player_view bytes=16278` |
-| RNF-05 a RNF-08 (seguridad) | CP-08 a CP-11 |
-| RNF-12 a RNF-14 (confiabilidad) | CP-01, CP-02, CP-04, CP-05, CP-07, CP-12 |
+| RNF-02, RNF-03 (desempeño) | server_smoke del 06/12: `world gen ms=87`, `player_view bytes=16446` |
+| RNF-05 a RNF-08 (seguridad) | CP-08 a CP-11, CP-13 |
+| RNF-12 a RNF-14 (confiabilidad) | CP-01, CP-02, CP-04, CP-05, CP-07, CP-15 |
 | RNF-22, RNF-23 (mantenibilidad) | Todas las suites; arnés de balance |
 | RNF-24 (idiomas) | run_tests: formato de números en español e inglés |
 
@@ -98,9 +102,13 @@ Comprobaciones de la suite de funcionalidades por fase:
 
 | Fecha | Defecto | Prueba | Estado |
 |---|---|---|---|
-| 09/11 | Los 7 errores del feedback del 26/10 (tarjeta de objetivo, coordenadas, textos internos, etiquetas de la nave, chat de alianza, audio, nombre de bot) | feedback_checks (24 comprobaciones) | Corregidos |
-| 10/11 | El Festival de la Flota dejaba de sumar aportes fuera de los Eventos de Singularidad; lo detectó una prueba nueva de la Fase 6 | features_checks (Fase 6) | Corregido |
-| 12/11 | Guardar el volumen en el título borraba el idioma elegido | Regresión: preferencias del título (falla sin el arreglo, pasa con él) | Corregido |
+| 09/11 | Los 7 errores del feedback del 26/10 (tarjeta de objetivo, coordenadas, textos internos, etiquetas de la nave, chat de alianza, audio, nombre de bot) | feedback_checks | Corregidos |
+| 10/11 | El Festival de la Flota dejaba de sumar aportes fuera de los Eventos de Singularidad | features_checks (Fase 6) | Corregido |
+| 10/11 | En Temporada de Caza la interfaz mostraba un coste de Energía distinto al que cobraba el servidor | features_checks | Corregido |
+| 12/11 | Guardar el volumen en el título borraba el idioma elegido | Regresión: preferencias del título | Corregido |
+| 12/11 | La ventana de flota estimaba mal la llegada con la formación Cuña | features_checks | Corregido |
+| 13/11 | Los refuerzos en camino no contaban para la capacidad de la nave aliada | features_checks (Asedio y refuerzos) | Corregido |
+| 29/11 | Mejora general: reclamos guardados tras recargar, escudo al atacar, permisos R4/R5 y acciones `debug_` en el servidor dedicado | features_checks (Mejora general) | Corregidos |
 
 ## 9. Pendientes
 
@@ -110,6 +118,6 @@ Comprobaciones de la suite de funcionalidades por fase:
 
 ## 10. Notas sobre las salidas
 
-Los avisos `ObjectDB instances leaked at exit` y `resources still in use at exit` del final de algunas salidas los emite Godot al cerrar el proceso de prueba. El mensaje `Parent node is busy setting up children` de la suite de funcionalidades aparece cuando la prueba del título crea la música sin una escena activa. Ninguno de los tres es una falla de las pruebas.
+Los avisos `ObjectDB instances leaked at exit` y `resources still in use at exit` del final de algunas salidas los emite Godot al cerrar el proceso de prueba. El mensaje `Parent node is busy setting up children` de la suite de funcionalidades aparece cuando la prueba del título crea la música sin una escena activa. Ninguno es una falla de las pruebas.
 
 Historial de ejecuciones anteriores: [docs/TESTING.md](../../docs/TESTING.md).
