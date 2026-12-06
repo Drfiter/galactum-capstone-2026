@@ -1,5 +1,7 @@
 # Pruebas y calidad
 
+> **Vigente (06/12/2026, v0.12.8):** 281 comprobaciones + prueba de humo, 0 fallas. Documento oficial: [Documento 06 - Plan de Pruebas](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Documento%2006%20-%20Plan%20de%20Pruebas.docx); salidas en [Documentacion/Pruebas/resultados_2026-12-06](../Documentacion/Pruebas/resultados_2026-12-06/). Lo que sigue es el registro anterior.
+
 ## Pruebas vigentes — 10 de noviembre de 2026
 
 Todas se ejecutan sin interfaz gráfica con Godot 4.6.2 desde la carpeta `mvp-v0.12/` del repositorio técnico (`Ejecutar_Pruebas.bat` las corre en Windows). Las salidas completas de esta ejecución están en [docs/pruebas](./pruebas/).

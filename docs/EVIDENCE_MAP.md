@@ -1,5 +1,11 @@
 # Mapa de evidencias
 
+## Regularización del 6 de diciembre de 2026
+
+| Pendiente señalado | Dónde está |
+|---|---|
+| Pruebas (documentación técnica) | [Fase 2/Evidencias Proyecto (version Agil)/Documento 06 - Plan de Pruebas.docx](../Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Documento%2006%20-%20Plan%20de%20Pruebas.docx), con el plan, los casos, los criterios y los resultados del 06/12/2026. Copia y salidas completas en [Documentacion/Pruebas](../Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) |
+
 ## Regularización del 26 de noviembre de 2026
 
 Respuesta a la revisión docente de evidencias.
@@ -21,7 +27,7 @@ Respuesta a la revisión docente de evidencias.
 | Innovación | [Documentacion/Innovacion/Innovacion_Galactum.md](../Documentacion/Innovacion/Innovacion_Galactum.md) (+ .docx) |
 | README: integrantes y roles | [README › Integrantes y roles](../README.md#integrantes-y-roles) |
 
-Pendientes de Juan Castro (los regulariza él): diarios y autoevaluaciones 1.1, 1.2 y 1.3 de la Fase 1 y diario 3.1 de la Fase 3.
+Las evidencias individuales de Juan Castro (1.1, 1.2, 1.3 y 3.1) las subió él el 01/12 (commit `c9f253d`).
 
 ## Evidencias vigentes — 10 de noviembre de 2026
 

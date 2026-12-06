@@ -110,16 +110,16 @@ Abrir http://localhost:8080 → *Servidor dedicado* → usuario y contraseña �
 
 ## Pruebas
 
-| Suite | Resultado (26/11/2026) |
+| Suite | Resultado (06/12/2026, v0.12.8) |
 |---|---|
 | Pruebas canónicas (`run_tests`) | 24 OK, 0 fallidas |
 | Bucle completo del servidor (`server_smoke`) | 0 fallas |
-| Errores del feedback (`feedback_checks`) | 24 OK, 0 fallidas |
-| Funcionalidades nuevas (`features_checks`) | 207 OK, 0 fallidas |
+| Regresión de errores corregidos (`feedback_checks`) | 43 OK, 0 fallidas |
+| Funcionalidades (`features_checks`) | 214 OK, 0 fallidas |
 | Arnés de balance, 10.000 combates por enfrentamiento | 15/15 enfrentamientos entre 60 % y 75 % |
 | Docker: build, salud, cuentas por nginx, persistencia y navegador | Verificado |
 
-Plan, criterios y salidas completas: [Documentacion/Pruebas](./Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) · historial en [docs/TESTING.md](./docs/TESTING.md).
+Documento de pruebas (plan, casos, criterios y resultados): [Documento 06 - Plan de Pruebas](./Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Documento%2006%20-%20Plan%20de%20Pruebas.docx) en la Fase 2 ([versión Markdown](./Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Documento%2006%20-%20Plan%20de%20Pruebas.md)); copia y salidas completas en [Documentacion/Pruebas](./Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) · historial en [docs/TESTING.md](./docs/TESTING.md).
 
 ## Documentación del proyecto
 
@@ -129,7 +129,7 @@ Plan, criterios y salidas completas: [Documentacion/Pruebas](./Documentacion/Pru
 | Modelo de datos con diagrama | [Documentacion/Modelo de Datos](./Documentacion/Modelo%20de%20Datos/README.md) |
 | Requisitos no funcionales | [Documentacion/Requisitos No Funcionales](./Documentacion/Requisitos%20No%20Funcionales/Requisitos_No_Funcionales_Galactum.md) |
 | Docker: `Dockerfile`, `docker-compose.yml`, `.env.example` | [Documentacion/Docker](./Documentacion/Docker/README.md) |
-| Plan y resultados de pruebas | [Documentacion/Pruebas](./Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) |
+| Plan y resultados de pruebas | [Documento 06 - Plan de Pruebas](./Fase%202/Evidencias%20Proyecto%20%28version%20Agil%29/Documento%2006%20-%20Plan%20de%20Pruebas.docx) · [Documentacion/Pruebas](./Documentacion/Pruebas/Plan_y_Resultados_de_Pruebas_Galactum.md) |
 | Innovación | [Documentacion/Innovacion](./Documentacion/Innovacion/Innovacion_Galactum.md) |
 
 ## Evidencias CAPSTONE
